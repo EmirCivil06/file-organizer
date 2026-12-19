@@ -1,0 +1,110 @@
+{
+  "categories": [
+    {
+      "name": "images",
+      "file-types": [
+        ".jpg", ".jpeg", ".jfif", ".png", ".gif", ".bmp", ".webp", ".tiff", ".tif",
+        ".heic", ".heif", ".avif", ".ico",
+        ".raw", ".cr2", ".cr3", ".nef", ".arw", ".dng", ".orf", ".rw2", ".raf",
+        ".svg", ".ai", ".eps",
+        ".psd", ".xcf", ".kra", ".sketch", ".fig", ".afphoto", ".afdesign"
+      ]
+    },
+    {
+      "name": "videos",
+      "file-types": [
+        ".mp4", ".mkv", ".avi", ".mov", ".wmv", ".flv", ".webm", ".m4v",
+        ".mpg", ".mpeg", ".3gp", ".vob", ".ogv", ".mts", ".m2ts"
+      ]
+    },
+    {
+      "name": "audio",
+      "file-types": [
+        ".mp3", ".wav", ".flac", ".aac", ".ogg", ".oga", ".m4a", ".wma",
+        ".opus", ".aiff", ".aif", ".alac", ".amr", ".mid", ".midi"
+      ]
+    },
+    {
+      "name": "documents",
+      "file-types": [
+        ".doc", ".docx", ".odt", ".rtf", ".txt", ".md", ".pages", ".tex",
+        ".pdf", ".epub", ".mobi", ".azw", ".azw3", ".djvu", ".fb2"
+      ]
+    },
+    {
+      "name": "spreadsheets",
+      "file-types": [
+        ".xls", ".xlsx", ".xlsm", ".ods", ".csv", ".tsv", ".numbers"
+      ]
+    },
+    {
+      "name": "presentations",
+      "file-types": [
+        ".ppt", ".pptx", ".odp", ".key"
+      ]
+    },
+    {
+      "name": "archives",
+      "file-types": [
+        ".tar.gz", ".tar.bz2", ".tar.xz", ".tar.zst",
+        ".zip", ".rar", ".7z", ".tar", ".gz", ".tgz", ".bz2", ".xz",
+        ".zst", ".lz", ".lzma", ".cab"
+      ]
+    },
+    {
+      "name": "disk-images",
+      "file-types": [
+        ".iso", ".img", ".dmg", ".vhd", ".vhdx", ".vmdk", ".qcow2"
+      ]
+    },
+    {
+      "name": "applications",
+      "file-types": [
+        ".exe", ".msi", ".msix", ".appx",
+        ".app", ".pkg",
+        ".deb", ".rpm", ".appimage", ".flatpak", ".snap", ".run",
+        ".apk", ".aab", ".ipa",
+        ".jar"
+      ]
+    },
+    {
+      "name": "code",
+      "file-types": [
+        ".py", ".java", ".kt", ".kts", ".c", ".h", ".cpp", ".cc", ".hpp",
+        ".cs", ".go", ".rs", ".rb", ".php", ".swift", ".dart", ".lua", ".r",
+        ".scala", ".pl", ".hs", ".m", ".ts",
+        ".html", ".htm", ".css", ".scss", ".sass", ".less",
+        ".js", ".mjs", ".jsx", ".tsx", ".vue", ".svelte",
+        ".sh", ".bash", ".zsh", ".bat", ".cmd", ".ps1",
+        ".ipynb"
+      ]
+    },
+    {
+      "name": "data-and-config",
+      "file-types": [
+        ".json", ".xml", ".yaml", ".yml", ".toml", ".ini", ".cfg", ".conf",
+        ".env", ".properties",
+        ".db", ".sqlite", ".sqlite3", ".sql", ".mdb", ".accdb",
+        ".parquet", ".avro",
+        ".log"
+      ]
+    },
+    {
+      "name": "shortcuts",
+      "file-types": [
+        ".lnk", ".url", ".desktop", ".webloc", ".torrent"
+      ]
+    },
+    {
+      "name": "other",
+      "file-types": []
+    },
+    {
+      "name": "cat_ignored",
+      "file-types": [
+        ".tmp", ".temp", ".bak", ".crdownload", ".part", ".partial",
+        ".download", ".swp"
+      ]
+    }
+  ]
+}
